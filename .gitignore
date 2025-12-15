@@ -1,0 +1,7 @@
+/uploaded_files/
+*.env
+.env
+./backend_server/__pycache__/
+./backend_server/ai_modules/__pycache__/
+./backend_server/apis/__pycache__/  
+./backend_server/api/uploaded_files
